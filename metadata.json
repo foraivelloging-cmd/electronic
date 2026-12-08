@@ -1,0 +1,6 @@
+{
+  "name": "Electra Exchange — Hybrid EV Charging & Battery Swapping",
+  "description": "Next-generation 50% solar and 50% grid hybrid electric vehicle charging and battery-swapping station project at FITP, PAF-IAST, Haripur, Pakistan. Zero Wait, Infinite Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
